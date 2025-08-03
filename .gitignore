@@ -1,0 +1,15 @@
+# Ignore MySQL data
+docker/mysql/data/*
+!docker/mysql/data/.gitkeep
+
+# Ignore Laravel common
+/vendor/
+/node_modules/
+/.env
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
